@@ -1,125 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500&display=swap" rel="stylesheet">
-<title>Eye makeup and your ocular surface: what you should know</title>
-<meta name="description" content="How eye makeup, brushes and removers can affect the surface of your eye, and simple habits that lower the risk. Based on the 2023 TFOS report on cosmetics.">
-<style>
-:root{--bg:#fff;--ink:#16202b;--muted:#586373;--rule:#e3e8ee;--soft:#f2f6f9;--card:#fff;
---a1:#0f7b86;--a2:#4a55c9;--a3:#d4811a;--a1t:#e1f3f4;--a2t:#e8eafa;--a3t:#fbefdc;--on:#fff;--shadow:0 6px 24px rgba(22,32,43,.08);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f151b;--ink:#e8edf1;--muted:#9aa6b2;--rule:#26303a;--soft:#161e26;--card:#151d25;
---a1:#5fc3cc;--a2:#9aa3f5;--a3:#f0b05a;--a1t:#12333a;--a2t:#1e2347;--a3t:#3a2a12;--on:#0f151b;--shadow:0 6px 24px rgba(0,0,0,.4);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f151b;--ink:#e8edf1;--muted:#9aa6b2;--rule:#26303a;--soft:#161e26;--card:#151d25;
---a1:#5fc3cc;--a2:#9aa3f5;--a3:#f0b05a;--a1t:#12333a;--a2t:#1e2347;--a3t:#3a2a12;--on:#0f151b;--shadow:0 6px 24px rgba(0,0,0,.4);color-scheme:dark}
-*{box-sizing:border-box}
-html{font-size:18px;-webkit-text-size-adjust:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.65}
-.wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
-a{color:inherit}
-a:focus-visible{outline:2px solid var(--a1);outline-offset:3px;border-radius:3px}
-h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:500;line-height:1.2;margin:0}
-h1{font-size:clamp(2.2rem,6vw,3.4rem);letter-spacing:-.015em}
-h2{font-size:1.7rem;margin-bottom:.4rem}
-h3{font-size:1.2rem}
-p{margin:.35rem 0 0}
-.bar{display:flex;justify-content:space-between;align-items:center;padding-top:1.1rem;padding-bottom:1.1rem;gap:1rem;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:.55rem;text-decoration:none;font-family:"Newsreader",serif;font-size:1.3rem;color:var(--a1)}
-nav{display:flex;gap:.4rem;font-size:.88rem;flex-wrap:wrap}
-nav a{text-decoration:none;color:var(--muted);padding:.4rem .85rem;border-radius:6px}
-nav a:hover{background:var(--soft);color:var(--ink)}
-nav a[aria-current]{background:var(--a1t);color:var(--a1)}
-main{padding:2.5rem 0 5rem}
-.more{display:inline-block;margin-top:2rem;font-size:.9rem;color:var(--a1);font-weight:500}
-article{max-width:38rem;margin:0 auto}
-article h2{margin-top:2.2rem}
-article p{margin:1rem 0;font-family:"Newsreader",Georgia,serif;font-size:1.2rem;line-height:1.75}
-article ul{margin:1rem 0;padding-left:1.3rem;font-family:"Newsreader",Georgia,serif;font-size:1.2rem;line-height:1.75}
-article li{margin-bottom:.55rem}
-article p.meta{font-family:"Public Sans",system-ui,sans-serif;display:inline-block;margin:.9rem 0 0;font-size:.76rem;color:var(--muted);background:var(--soft);padding:.15rem .7rem;border-radius:4px;line-height:1.65}
-.callout{background:var(--a3t);border-left:4px solid var(--a3);padding:.9rem 1.1rem;margin:1.8rem 0;border-radius:0 6px 6px 0}
-.callout p{margin:0}
-article p.source,article p.disclaimer{font-family:"Public Sans",system-ui,sans-serif;font-size:.85rem;line-height:1.6;color:var(--muted)}
-article p.source{margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
-footer{border-top:1px solid var(--rule);padding:3.5rem 0 2.5rem;font-size:.85rem;color:var(--muted);margin-top:2rem}
-.fbox{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;background:var(--soft);border:1px solid var(--rule);border-radius:8px;padding:1.8rem}
-.fbox h3{color:var(--ink)}
-.fbox p{max-width:24rem}
-.mailbox{display:flex;align-items:center;justify-content:space-between;gap:.8rem;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:.35rem .35rem .35rem 1rem;text-decoration:none;color:var(--ink);font-size:.9rem;min-width:min(100%,22rem)}
-.mailbox:hover{border-color:var(--a1)}
-.mailbox b{font-weight:400;overflow-wrap:anywhere}
-.mailbox span{background:var(--a1);color:var(--on);padding:.5rem 1rem;border-radius:5px;font-size:.85rem;white-space:nowrap}
-.fbar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:2.2rem}
-.fbar p{margin:0}
-footer .note{margin-top:1.2rem;font-size:.78rem}
-@media (max-width:520px){html{font-size:17px}}
-@media print{.bar,footer,.more{display:none}}
-</style>
-</head>
-<body>
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="index.html#home"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="currentColor"/></svg><span>Clear Sight</span></a>
-    <nav aria-label="Main">
-      <a href="index.html#articles" aria-current="page">Articles</a>
-      <a href="index.html#clinical">Clinical library</a>
-      <a href="index.html#tools">Tools</a>
-      <a href="index.html#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap">
-  <article>
+<article>
     <h1>Eye makeup and your ocular surface: what you should know</h1>
     <p class="meta">Eye makeup, December 16, 2026</p>
 
     <p>Eye makeup is part of daily life for many people. But the skin of the eyelid and the surface of the eye are very delicate, and what we put on the lids can end up in the eye. A 2023 report by the Tear Film &amp; Ocular Surface Society (TFOS) reviewed this topic. This article summarizes what it found.</p>
 
     <h2>How does makeup reach the eye?</h2>
-    <p>With every blink, some of the makeup on the eyelid moves into the tear film. This is common. It is why products meant &ldquo;only for the skin&rdquo; can still irritate the eye.</p>
+    <p>With every blink, some of the makeup on the eyelid moves into the tear film. This is common, and it is why products meant &ldquo;only for the skin&rdquo; can still irritate the eye.</p>
 
-    <h2>Mascara</h2>
-    <ul>
-      <li>Mascara ingredients can travel onto the ocular surface with blinking.</li>
-      <li>If they build up on the eyelid margin, they may block the meibomian glands and contribute to dry eye.</li>
-      <li>Reported problems include small lumps under the eyelid (mascaromas), eyelash loss, and allergic skin reactions.</li>
-      <li>Mascara wands can injure the cornea. In some reports, this injury was accompanied by an infected corneal ulcer.</li>
-      <li>Because mascara contains a lot of water, it is especially prone to microbial growth. In one study, mascaras had the widest variety of bacteria of any product tested.</li>
-    </ul>
-
-    <h2>Eyeliner</h2>
-    <ul>
-      <li>Eyeliner applied to the inner edge of the eyelid is more likely to reach the ocular surface and the eyelid glands, and may contribute to meibomian gland dysfunction.</li>
-      <li>In one study, glitter particles were detectable in the tear film about 10 minutes after eyeliner use.</li>
-    </ul>
+    <h2>Mascara and eyeliner</h2>
+    <p>Mascara is the product with the most reported problems. Its ingredients can travel onto the ocular surface with blinking, and if they build up on the edge of the eyelid, they may block the meibomian glands and contribute to dry eye. Other reported problems include small lumps under the eyelid, called mascaromas, as well as eyelash loss and allergic skin reactions. The wand can also scratch the cornea, and in some reports this injury was accompanied by an infected corneal ulcer. Mascara contains a lot of water, which makes it especially prone to microbial growth: in one study, it carried the widest variety of bacteria of any product tested.</p>
+    <p>Eyeliner raises a similar concern. When it is applied to the inner edge of the eyelid, it is more likely to reach the ocular surface and the eyelid glands. In one study, glitter particles from an eyeliner could be found in the tear film about 10 minutes after use.</p>
 
     <h2>Eye shadow</h2>
-    <ul>
-      <li>All types of eye shadow, even powders, can become contaminated. In one study, 67% of 1,345 eye shadow samples taken from retail stores carried at least one type of microorganism.</li>
-      <li>Avoid open &ldquo;testers&rdquo; in stores and salons.</li>
-      <li>In one case report, powder eye shadow got under a LASIK flap created 6.5 years earlier. The doctor had to lift the flap and remove the powder. Keep your hands steady while applying makeup near the eye.</li>
-    </ul>
+    <p>Even powder eye shadow can become contaminated. In one study, 67% of 1,345 eye shadow samples taken from retail stores carried at least one type of microorganism, which is also why open &ldquo;testers&rdquo; in stores and salons are best avoided. Application itself matters too. In one case report, powder got under a LASIK flap that had been created 6.5 years earlier, and the doctor had to lift the flap to remove it. Keep your hands steady when applying makeup near the eye.</p>
 
-    <h2>Brushes and sponges</h2>
-    <ul>
-      <li>Brushes and sponges can harbor microbes. In a study of 100 beauty salon tools, every sampled tool carried <em>Staphylococcus aureus</em>.</li>
-      <li>Wash brushes about once a week and sponges after each use with baby shampoo or a mild cleanser, and store them somewhere dry.</li>
-      <li>If you are allergic to nickel, animal hair, or latex, check what your tools are made of.</li>
-    </ul>
+    <h2>Brushes, sponges and removers</h2>
+    <p>Brushes and sponges can harbor microbes. In a study of 100 beauty salon tools, every sampled tool carried <em>Staphylococcus aureus</em>. Washing brushes about once a week and sponges after each use with baby shampoo or a mild cleanser, then letting them dry, helps. If you are allergic to nickel, animal hair, or latex, check what your tools are made of.</p>
+    <p>Removing makeup carries its own risks. All three common types of remover (oil-based, oil-free, and micellar) can migrate under the eyelid and increase tear evaporation, and oil-based ones reduce tear film stability the most. Waterproof makeup needs stronger removers, which are harsher on the eye. Rubbing the eyelids hard can also make dermatitis worse in people prone to eczema, so be gentle.</p>
 
-    <h2>Makeup removers</h2>
-    <ul>
-      <li>All three common types (oil-based, oil-free, and micellar) can migrate under the eyelid and increase tear evaporation. Oil-based removers reduce tear film stability the most.</li>
-      <li>Waterproof makeup needs stronger removers, which carry more risk themselves.</li>
-      <li>Don&rsquo;t rub the eyelids hard. In people prone to eczema, rubbing can make eyelid dermatitis worse.</li>
-    </ul>
-
-    <h2>General tips</h2>
+    <h2>Simple habits that help</h2>
     <ul>
       <li>Don&rsquo;t share makeup or tools.</li>
       <li>Avoid applying makeup to the inner edge of the eyelid.</li>
@@ -130,29 +29,4 @@ footer .note{margin-top:1.2rem;font-size:.78rem}
       <p><strong>Don&rsquo;t wait:</strong> pain, blurred vision, or light sensitivity after something gets into your eye may signal corneal injury. See an eye doctor promptly.</p>
     </div>
 
-    <p class="source">Source: Sullivan DA, et al. TFOS Lifestyle: Impact of cosmetics on the ocular surface. <em>Ocul Surf.</em> 2023;29:77&ndash;130. <a href="https://doi.org/10.1016/j.jtos.2023.04.005" rel="noopener">doi:10.1016/j.jtos.2023.04.005</a></p>
-    <p class="disclaimer">This article does not replace an eye examination or medical advice.</p>
-  </article>
-  <p style="text-align:center"><a class="more" href="index.html#articles">Back to articles</a></p>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="fbox">
-      <div><h3>Questions, or want access to the clinical library?</h3><p>Send an email and I will get back to you.</p></div>
-      <a class="mailbox" href="mailto:Maryam.yari.one@gmail.com"><b>Maryam.yari.one@gmail.com</b><span>Write to me</span></a>
-    </div>
-    <div class="fbar">
-      <p>&copy; 2026 Clear Sight</p>
-      <nav aria-label="Footer">
-        <a href="index.html#articles">Articles</a>
-        <a href="index.html#clinical">Clinical library</a>
-        <a href="index.html#tools">Tools</a>
-        <a href="index.html#contact">Contact</a>
-      </nav>
-    </div>
-    <p class="note">Information on this site is educational and does not replace an eye examination.</p>
-  </div>
-</footer>
-</body>
-</html>
+    <p class="source">Source: Sullivan DA, et al. TFOS Lifestyle: Impact of cosmetics on the ocular surface. <em>Ocul Surf.</em> 2023;29:77&ndash;130. <a href="https://doi.org/10.1016/j.jtos.2023.04.005" rel="noopener">doi:10.1016/j.jtos.2023.04.005</a>
