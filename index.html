@@ -189,7 +189,7 @@ $("tagline").textContent = SITE.tagline;
 document.querySelectorAll("[data-articles]").forEach(el => {
   const limit = parseInt(el.dataset.articles, 10) || ARTICLES.length;
   el.innerHTML = [...ARTICLES].sort((a, b) => b.date.localeCompare(a.date)).slice(0, limit).map(a =>
-    '<li><a href="#article-' + a.id + '"><h3>' + a.title + '</h3><p>' + a.summary + '</p><span class="meta">' + a.tag + ', ' + fmt(a.date) + '</span></a></li>').join("");
+    '<li><a href="' + (a.url || '#article-' + a.id) + '"><h3>' + a.title + '</h3><p>' + a.summary + '</p><span class="meta">' + a.tag + ', ' + fmt(a.date) + '</span></a></li>').join("");
 });
 document.querySelector("[data-clinical]").innerHTML = CLINICAL.map(c => {
   const s = encodeURIComponent("Access request: " + c.title);
