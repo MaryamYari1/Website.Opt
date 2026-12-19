@@ -72,3 +72,11 @@ footer{border-top:1px solid var(--rule);padding:3.5rem 0 2.5rem;font-size:.85rem
 footer .note{margin-top:1.2rem;font-size:.78rem}
 @media (max-width:760px){.hero{padding:2.2rem 1.3rem}.tri{grid-template-columns:1fr}}
 @media (max-width:520px){html{font-size:17px}.mailbox{flex-direction:column;align-items:stretch;padding:.5rem;text-align:center}.mailbox b{padding:.3rem 0}.list:not(.cards)>li:has(.btn){flex-direction:column;align-items:flex-start}}
+
+article ul{padding-left:1.3rem;margin:1rem 0}
+article li{font-family:"Newsreader",Georgia,serif;font-size:1.2rem;line-height:1.75;margin:.4rem 0}
+.callout{background:var(--a3t);border-left:4px solid var(--a3);border-radius:6px;padding:.4rem 1.2rem;margin:2rem 0}
+.callout p{margin:.8rem 0;font-size:1.1rem}
+article p.source,article p.disclaimer{font-family:"Public Sans",system-ui,sans-serif;font-size:.85rem;color:var(--muted);line-height:1.6}
+article p.source a{color:var(--a1)}
+
