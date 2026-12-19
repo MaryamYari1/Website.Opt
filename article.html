@@ -19,14 +19,24 @@
 
 <script src="site.js"></script>
 <script>
-/* The article is chosen by the address, for example article.html?id=oct-scan */
+/* The article is chosen by the address, for example article.html?id=eye-makeup */
 const id = new URLSearchParams(location.search).get("id");
 const a = ARTICLES.find(x => x.id === id);
 const box = document.getElementById("article-body");
+
+function block(p) {
+  if (typeof p === "string") return '<p>' + p + '</p>';
+  if (p.h) return '<h2>' + p.h + '</h2>';
+  if (p.list) return '<ul>' + p.list.map(i => '<li>' + i + '</li>').join("") + '</ul>';
+  if (p.note) return '<div class="callout" role="note"><p>' + p.note + '</p></div>';
+  if (p.source) return '<p class="source">' + p.source + '</p>';
+  if (p.small) return '<p class="disclaimer">' + p.small + '</p>';
+  return "";
+}
+
 if (a) {
   document.title = a.title + " | " + SITE.name;
-  box.innerHTML = '<h1>' + a.title + '</h1><p class="meta">' + a.tag + ', ' + fmt(a.date) + '</p>' +
-    a.body.map(p => typeof p === "string" ? '<p>' + p + '</p>' : '<h2>' + p.h + '</h2>').join("");
+  box.innerHTML = '<h1>' + a.title + '</h1><p class="meta">' + a.tag + ', ' + fmt(a.date) + '</p>' + a.body.map(block).join("");
 } else {
   box.innerHTML = '<h1>Article not found</h1><p>This article does not exist. <a href="index.html#articles">See all articles</a></p>';
 }
